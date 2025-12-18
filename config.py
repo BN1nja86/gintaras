@@ -1,0 +1,3 @@
+TOKEN = "8490287546:AAGsCuPXmLDrSd2yR3Xcb-rXLyMGBOtLNIw"
+ADMIN_ID = [6373403021, 1493366999]
+DB_URL = "sqlite+aiosqlite:///database.db"
